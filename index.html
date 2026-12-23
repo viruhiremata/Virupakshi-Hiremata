@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Virupakshi Hiremata — Genetics &amp; Plant Breeding</title>
+  <meta name="description" content="Personal academic homepage of Dr. Virupakshi Hiremata — Assistant Professor, Genetics and Plant Breeding, Researcher in cucurbit improvement, QTL mapping, and underutilized crops.">
+  <style>
+    :root {
+      --primary: #14452F;
+      --primary-dark: #0c2b1d;
+      --primary-light: #1e5c40;
+      --accent: #C59B27;
+      --accent-soft: #f7f1df;
+      --bg: #f4f6f5;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #d9e2ec;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Header / Hero */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #ffffff;
+      padding: 52px 20px 44px;
+      border-bottom: 5px solid var(--accent);
+    }
+
+    .hero {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .avatar-wrap {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      border: 4px solid var(--accent);
+      background: #ffffff;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 2.4rem;
+      font-weight: 700;
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .hero-info {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .hero-info h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+      margin-bottom: 6px;
+    }
+
+    .hero-info .role {
+      font-size: 1.1rem;
+      color: #f3f7f4;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .hero-info .affiliation {
+      font-size: 0.96rem;
+      color: #cbd5d1;
+      margin-bottom: 14px;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+
+    .btn-gold {
+      background: var(--accent);
+      color: #102a1d;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    /* Navigation */
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    .nav-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 1020px;
+      margin: 28px auto;
+      padding: 0 20px 40px;
+    }
+
+    section.card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 28px 30px;
+      margin-bottom: 22px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.38rem;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+      display: inline-block;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .info-box {
+      background: #f8faf9;
+      border: 1px solid #e4ece7;
+      border-top: 3px solid var(--primary);
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .info-box h3 {
+      color: var(--primary);
+      font-size: 1.02rem;
+      margin-bottom: 8px;
+    }
+
+    .info-box p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Lists */
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .timeline-item {
+      padding: 12px 0 12px 16px;
+      border-left: 3px solid var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-item .period {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary-light);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .timeline-item .title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .timeline-item .place {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Publications */
+    .pub-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #edf2ef;
+      font-size: 0.94rem;
+    }
+
+    .pub-item:last-child {
+      border-bottom: none;
+    }
+
+    .pub-item a {
+      color: var(--primary-light);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .pub-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* Tags */
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      background: #e9f2ed;
+      color: var(--primary);
+      padding: 5px 11px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* Contact Cards */
+    .contact-card {
+      background: var(--accent-soft);
+      border: 1px solid #e7d9b0;
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .contact-card a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 26px 20px 36px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 36px 18px;
+        text-align: center;
+      }
+      .hero {
+        justify-content: center;
+      }
+      .hero-links {
+        justify-content: center;
+      }
+      .hero-info h1 {
+        font-size: 1.75rem;
+      }
+      section.card {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <div class="avatar-wrap">
+        <img src="Photo.jpg" alt="Dr. Virupakshi Hiremata" onerror="this.style.display='none'; this.parentNode.textContent='VH';">
+      </div>
+      <div class="hero-info">
+        <h1>Dr. Virupakshi Hiremata</h1>
+        <div class="role">Assistant Professor, Department of Genetics and Plant Breeding</div>
+        <div class="affiliation">College of Horticulture, Mudigere-577132 &middot; KSNUAHS, Shivamogga, Karnataka, India</div>
+        <div class="hero-links">
+          <a class="btn btn-gold" href="mailto:virugpb2019@gmail.com">Email Me</a>
+          <a class="btn btn-outline" href="#publications">Publications</a>
+          <a class="btn btn-outline" href="#research">Research</a>
+          <a class="btn btn-outline" href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#about">About</a>
+      <a href="#research">Research Interests</a>
+      <a href="#publications">Publications</a>
+      <a href="#books">Books &amp; Chapters</a>
+      <a href="#journey">Academic Journey</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>
+        I am <strong>Dr. Virupakshi Hiremata</strong>, an Assistant Professor in the Department of Genetics and Plant Breeding at the College of Horticulture, Mudigere (Keladi Shivappa Nayaka University of Agricultural and Horticultural Sciences, Shivamogga). My work brings together classical plant breeding, quantitative genetics, molecular markers, and nutritional profiling to improve horticultural crops and conserve indigenous agrobiodiversity of the Western Ghats.
+      </p>
+      <p>
+        Previously, I served as a <strong>DST-ANRF National Post-Doctoral Fellow</strong> at the University of Agricultural Sciences, GKVK, Bengaluru (2024–2026), and as a <strong>Senior Research Fellow</strong> at ICAR-IIHR, Bengaluru (2023–2024). Alongside research and university teaching, I actively collaborate with farmers, students, and interns through field demonstrations, participatory seed production, and training workshops.
+      </p>
+      <div class="tag-list">
+        <span class="tag">Plant Breeding</span>
+        <span class="tag">Quantitative Genetics</span>
+        <span class="tag">QTL Mapping &amp; GWAS</span>
+        <span class="tag">Marker-Assisted Selection</span>
+        <span class="tag">Underutilized Crops</span>
+        <span class="tag">LC-MS/MS &amp; HPLC Profiling</span>
+      </div>
+    </section>
+
+    <section id="research" class="card">
+      <h2>Research Interests</h2>
+      <div class="grid-3">
+        <div class="info-box">
+          <h3>Cucurbit Crop Improvement</h3>
+          <p>Intra-specific hybridization, extended shelf-life breeding, and fruit quality improvement in muskmelon using Mangalore melon (<em>Cucumis melo</em> ssp. <em>agrestis</em> var. <em>acidulus</em>).</p>
+        </div>
+        <div class="info-box">
+          <h3>Molecular Breeding &amp; Genomics</h3>
+          <p>SSR/SNP marker development, biparental QTL mapping, GWAS, marker-assisted backcrossing (MABC), genomic selection, and candidate gene discovery.</p>
+        </div>
+        <div class="info-box">
+          <h3>Indigenous &amp; Western Ghats Crops</h3>
+          <p>Conservation, germplasm characterization, and metabolomic profiling of underutilized horticultural crops including Mangalore melon, spiny gourd, and horned gourd.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="card">
+      <h2>Selected Publications</h2>
+      <div class="pub-item">
+        Nair, K. R., Satish, D., <strong>Hiremata, V.</strong>, Fakrudin, B., Pallavi, H. M., Gunnaiah, R., et al. (2026). Molecular and Morphological Insights into the Diversity of <em>Moringa oleifera</em>: A Comparative Analysis. <em>J. Genetic Engineering &amp; Biotechnology</em>, 24(206), 100688. <a href="https://doi.org/10.1016/j.jgeb.2026.100688" target="_blank" rel="noopener">DOI</a>
+      </div>
+      <div class="pub-item">
+        Sasipriya, S., <strong>Hiremata, V.</strong>, Bandhavi, R. D., et al. (2026). Harnessing halophyte adaptations for salinity resilient agriculture through genetic mechanisms and crop improvement. <em>Discover Plants</em>, 3, 225. <a href="https://doi.org/10.1007/s44372-026-00685-y" target="_blank" rel="noopener">DOI</a>
+      </div>
+      <div class="pub-item">
+        <strong>Hiremata, V.</strong>, Shet, R. M., Gunnaiah, R., et al. (2026). Revealing predominant gene effects in intraspecific hybrids derived from Muskmelon and Mangalore melon for shelf life, fruit yield and fruit quality traits through generation mean analysis. <em>Vegetos</em>. <a href="https://doi.org/10.1007/s42535-026-01943-w" target="_blank" rel="noopener">DOI</a>
+      </div>
+      <div class="pub-item">
+        <strong>Hiremata, V.</strong>, Mogra, P., Narayanaswamy, M., Gunnaiah, R., et al. (2026). Evaluating genetic diversity among arecanut (<em>Areca catechu</em> L.) cultivars through morphological and molecular analysis. <em>Israel J. Plant Sci.</em> <a href="https://doi.org/10.1163/22238980-bja10158" target="_blank" rel="noopener">DOI</a>
+      </div>
+      <div class="pub-item">
+        <strong>Hiremata, V.</strong>, Narayana Swamy, M., Hadimani, A., et al. (2025). Survey and assessment of genetic diversity for yellow leaf disease resistance and susceptibility in Arecanut using molecular markers. <em>Journal of Horticultural Sciences</em>, 20(1). <a href="https://doi.org/10.24154/jhs.v20i1.2801" target="_blank" rel="noopener">DOI</a>
+      </div>
+      <div class="pub-item">
+        <strong>Hiremata, V.</strong>, Shet, R. M., Gunnaiah, R., &amp; Prashantha, A. (2025). Assessment of genetic variability for intraspecific hybrid derived from muskmelon and Mangalore melon (Arka Siri &times; SS-17). <em>Electronic Journal of Plant Breeding</em>, 16(1), 96–101. <a href="https://doi.org/10.37992/2025.1601.016" target="_blank" rel="noopener">DOI</a>
+      </div>
+      <div class="pub-item">
+        <strong>Hiremata, V.</strong>, Shet, R. M., Gunnaiah, R., et al. (2023). Mangalore melon (<em>Cucumis melo</em> ssp. <em>agrestis</em> var. <em>acidulus</em>): a neglected and underutilized vegetable of the Western Ghats of India. <em>Genetic Resources and Crop Evolution</em>, 70, 1895–1902. <a href="https://doi.org/10.1007/s10722-023-01585-w" target="_blank" rel="noopener">DOI</a>
+      </div>
+    </section>
+
+    <section id="books" class="card">
+      <h2>Books &amp; Chapters</h2>
+      <ul>
+        <li><strong>Co-Edited Book (2026):</strong> <em>Advances in Plant Pathology: Disease Management, Crop Protection and Sustainable Practices</em>, Vol. 6, Iterative International Publishers.</li>
+        <li><strong>Co-Edited Book (2024):</strong> <em>Futuristic Trends in Biotechnology</em>, Vol. 3, Issue 12.</li>
+        <li><strong>Book Chapter:</strong> <em>Underutilized Vegetable Crops for Food and Nutritional Security</em>, in <em>Next Generation Crop Improvement for Agricultural Sustainability and Food Security</em>, CRC Press (pp. 154–179).</li>
+        <li><strong>Teaching Manual (2026):</strong> <em>Fundamentals of Plant Breeding (GPB-311, 2+1)</em>, College of Horticulture, Mudigere.</li>
+      </ul>
+    </section>
+
+    <section id="journey" class="card">
+      <h2>Academic Journey</h2>
+      <div class="grid-2">
+        <div>
+          <h3 style="color:var(--primary); font-size:1.05rem; margin-bottom:12px;">Experience</h3>
+          <div class="timeline-item">
+            <div class="period">Current</div>
+            <div class="title">Assistant Professor (Genetics &amp; Plant Breeding)</div>
+            <div class="place">College of Horticulture, Mudigere &middot; KSNUAHS, Shivamogga</div>
+          </div>
+          <div class="timeline-item">
+            <div class="period">2024 – 2026</div>
+            <div class="title">DST-ANRF National Post-Doctoral Fellow</div>
+            <div class="place">University of Agricultural Sciences, GKVK, Bengaluru</div>
+          </div>
+          <div class="timeline-item">
+            <div class="period">2023 – 2024</div>
+            <div class="title">Senior Research Fellow</div>
+            <div class="place">ICAR-IIHR, Bengaluru</div>
+          </div>
+          <div class="timeline-item">
+            <div class="period">2022 – 2023</div>
+            <div class="title">Young Professional (Biotechnologist)</div>
+            <div class="place">UAHS, Shivamogga</div>
+          </div>
+        </div>
+        <div>
+          <h3 style="color:var(--primary); font-size:1.05rem; margin-bottom:12px;">Education</h3>
+          <div class="timeline-item">
+            <div class="period">2019 – 2023</div>
+            <div class="title">Ph.D. in Genetics and Plant Breeding</div>
+            <div class="place">University of Horticultural Sciences, Bagalkot</div>
+          </div>
+          <div class="timeline-item">
+            <div class="period">2017 – 2019</div>
+            <div class="title">M.Sc. (Horti) in Genetics and Plant Breeding</div>
+            <div class="place">UAHS, Shivamogga</div>
+          </div>
+          <div class="timeline-item">
+            <div class="period">2013 – 2017</div>
+            <div class="title">B.Sc. (Agriculture)</div>
+            <div class="place">University of Agricultural Sciences, Raichur</div>
+          </div>
+          <div class="timeline-item">
+            <div class="period">PG Diplomas</div>
+            <div class="title">Agri. Warehouse Mgmt &middot; HRM &middot; IPR</div>
+            <div class="place">MANAGE Hyderabad &amp; Annamalai University</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="awards" class="card">
+      <h2>Selected Honors &amp; Awards</h2>
+      <ul>
+        <li>Travel Grants (2026) — <em>New Phytologist Next Generation Scientists</em> (IISER Pune) &amp; <em>Goa Research X Impact Conclave</em></li>
+        <li>Best Oral Presentation (2025) — 11th Indian Horticulture Congress, UAS, GKVK, Bengaluru</li>
+        <li>Best Ph.D. Research Thesis in Horticulture (2025) — Dr. S. B. Dandin S&amp;SPS, Bagalkot</li>
+        <li>National Post-Doctoral Fellowship (2024) — DST-ANRF, Govt. of India</li>
+        <li>Young Plant Breeder (2023) &middot; Best Thesis Award &amp; PNASF-Smt. Devi Ahuja Fellowship (2022)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <div class="grid-2">
+        <div class="contact-card">
+          <p><strong>Email:</strong> <a href="mailto:virugpb2019@gmail.com">virugpb2019@gmail.com</a></p>
+          <p><strong>Phone:</strong> +91 9886594476, +91 9113077177</p>
+        </div>
+        <div class="contact-card">
+          <p><strong>Address:</strong> Department of Genetics and Plant Breeding, College of Horticulture, Mudigere-577132, Karnataka, India</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Dr. Virupakshi Hiremata &middot; Mudigere, Karnataka, India
+  </footer>
+
+</body>
+</html>
